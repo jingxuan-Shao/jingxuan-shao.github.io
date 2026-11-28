@@ -90,3 +90,20 @@ a:hover { color: #123e75; }
 .profile-cn summary:hover { color: #123e75; }
 .profile-cn[open] summary { margin-bottom: 5px; }
 .profile-cn .chinese { margin: 0 0 5px; text-align: justify; }
+
+/* Chinese biography: hidden by default and toggled by an explicit button. */
+.profile-cn { margin-top: 2px; }
+.profile-cn-toggle {
+  display: inline-block;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #245a9b;
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+.profile-cn-toggle:hover { color: #123e75; }
+.profile-cn-content[hidden] { display: none !important; }
+.profile-cn-content .chinese { margin: 6px 0 5px; text-align: justify; }
